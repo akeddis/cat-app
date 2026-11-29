@@ -19,7 +19,7 @@ const captions = [
 
   "How did I get here?",
 
-  "I am Gus. My silence should not be mistaken for approval.",
+  "I am Gus. My silence should not be mistaken for approval. And did you just niccup?",
 
   "I'm Nola. Don't take this personally, but I'm judging you."
 ];
