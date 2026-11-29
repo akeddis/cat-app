@@ -11,6 +11,9 @@ const cats = [
   "/cats/cat10.jpg",
   "/cats/cat11.jpg",
   "/cats/cat12.jpg",
+  "/cats/cat13.jpg",
+  "/cats/cat14.jpg",
+  "/cats/cat15.jpg"
 ];
 
 export default cats;
