@@ -11,7 +11,7 @@ const captions = [
 
   "I live under this car now. Also, your life choices concern me.",
 
-  "I can hear you breathing!",
+  "I can hear you breathing! Stop it please.",
 
   "Something moved outside. This investigation may take several hours.",
 
@@ -27,7 +27,7 @@ const captions = [
 
   "I just Niccuped, did you hear it?",
 
-  "please go away, I'm sleeping"
+  "Please go away, I'm sleeping"
 ];
 
 export default captions;
