@@ -23,11 +23,11 @@ const captions = [
 
   "I'm Nola. Don't take this personally, but I'm judging you.",
 
+  " We were promised excitement. This is not it.",
+
   "I just Niccuped, did you hear it?",
 
-  "I have no idea what this button does.",
-
-  "We were promised excitement. This is not it."
+  "please go away, I'm sleeping"
 ];
 
 export default captions;
