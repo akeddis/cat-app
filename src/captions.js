@@ -11,7 +11,7 @@ const captions = [
 
   "I live under this car now. Also, your life choices concern me.",
 
-  "I have gathered you all here because disappointment must be addressed.",
+  "I can hear you breathing!",
 
   "Something moved outside. This investigation may take several hours.",
 
