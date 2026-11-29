@@ -1,16 +1,27 @@
 const captions = [
-  "I demand snacks.",
-  "The vacuum is my enemy.",
-  "This box belongs to me.",
-  "Human, explain yourself.",
-   "I demand snacks.",
-  "The vacuum is my enemy.",
-  "This box belongs to me.",
-  "Human, explain yourself.",
-   "I demand snacks.",
-  "I don't belong here, help!",
-  "This box belongs to me.",
-  "I regret nothing."
+  "I was awake earlier. You missed it.",
+
+  "I have expanded to assert dominance.",
+
+  "Spa day. No appointments available.",
+
+  "Continue. I'm curious how this ends.",
+
+  "I have become a croissant and wish to be treated as such.",
+
+  "I live under this car now. Also, your life choices concern me.",
+
+  "I have gathered you all here because disappointment must be addressed.",
+
+  "Something moved outside. This investigation may take several hours.",
+
+  "I am demonstrating advanced laziness. Try to keep up.",
+
+  "How did I get here?",
+
+  "I am Nola. My silence should not be mistaken for approval.",
+
+  "I'm Gus. Don't take this personally, but I'm judging you."
 ];
 
 export default captions;

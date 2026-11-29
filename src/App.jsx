@@ -3,25 +3,15 @@ import cats from "./cats";
 import captions from "./captions";
 
 function App() {
-
-  const [currentCat, setCurrentCat] = useState(
-    cats[0]
-  );
-
-  const [currentCaption, setCurrentCaption] =
-  useState(captions[0]);
+const [currentIndex, setCurrentIndex] =
+  useState(0);
 
 function chooseRandomCat() {
 
-  const randomCat =
-    cats[Math.floor(Math.random() * cats.length)];
+  const randomIndex =
+    Math.floor(Math.random() * cats.length);
 
-  const randomCaption =
-    captions[Math.floor(Math.random() * captions.length)];
-
-  setCurrentCat(randomCat);
-
-  setCurrentCaption(randomCaption);
+  setCurrentIndex(randomIndex);
 }
 
   return (
@@ -38,7 +28,7 @@ function chooseRandomCat() {
       <h1>🐱 Cat Wisdom</h1>
 
      <img
-  src={currentCat}
+  src={cats[currentIndex]}
   alt="Cat"
   style={{
     width: "400px",
@@ -53,9 +43,9 @@ function chooseRandomCat() {
         color: "#444"
       }}
     >
-      {currentCaption}
+  
     </h2>
-      <h2>{currentCaption}</h2>
+      <h2>{captions[currentIndex]}</h2>
 
       <br />
       <br />
